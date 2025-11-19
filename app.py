@@ -4,7 +4,7 @@ import numpy as np
 import altair as alt
 import dataiku
 
-st.title('Hello Streamlit on GitHub!')
+st.title('Hello Streamlit on GitHub, edited locally!')
 
 # This loads dummy data into a dataframe
 df = pd.DataFrame({
